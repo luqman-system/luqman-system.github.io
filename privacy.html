@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Privacy and data handling for the internal backup and recovery application used by Dieja and Teakline.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Privacy Policy | ERP Backup Dieja Teakline</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="frame">
+  <a class="brand" href="./" aria-label="ERP Backup Dieja Teakline home">
+    <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+      <rect width="40" height="40" rx="11" fill="currentColor"/>
+      <path d="m9 14 11-6 11 6-11 6z" fill="#baf2d2"/>
+      <path d="m9 20 11 6 11-6M9 26l11 6 11-6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/>
+    </svg>
+    ERP Backup
+  </a>
+  <nav aria-label="Main">
+    <a href="./">Overview</a>
+    <a href="privacy.html" aria-current="page">Privacy Policy</a>
+  </nav>
+</header>
+<main class="frame" id="content">
+  <article class="policy" aria-labelledby="policy">
+    <p class="label">ERP Backup Dieja Teakline</p>
+    <h1 id="policy">Privacy Policy</h1>
+    <p class="date">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
+    <p class="lead">The ERP administrators of Dieja and Teakline operate ERP Backup Dieja Teakline for internal backup and recovery. This policy explains what happens when an authorized operator connects a Google Drive account.</p>
+    <h2>What the app can access</h2>
+    <p>Google asks you to grant <code>drive.file</code>. This permission lets the app create and manage files and folders it creates or that you explicitly make available to it. The app can read, update, download and remove those items. It does not request permission to browse your entire Drive.</p>
+    <ul>
+      <li><strong>Archive contents.</strong> Backup packages can contain operational records, attachments, personal information, configuration and recovery materials. The tool encrypts the packages locally before sending them to Drive.</li>
+      <li><strong>File and storage information.</strong> The tool uses file and folder identifiers, names, sizes, timestamps, checksums and available storage to find the correct destination, prevent overwrites and verify transfers. Google can see file metadata.</li>
+      <li><strong>Authorization.</strong> Google provides access and refresh tokens so scheduled backups can run while you are signed out. The app keeps these credentials in restricted local storage, outside the archives. It does not ask for your Google password.</li>
+    </ul>
+    <h2>How we use and protect data</h2>
+    <p>The app uses Google data only to transfer, check, retain and restore authorized backups and to diagnose failures. It sends files to Google over HTTPS. It verifies the encrypted bytes after upload. The owner keeps the decryption key separate from the backup and supplies it privately for authorized recovery.</p>
+    <p>Google Drive stores the encrypted files in the authorized account. The operator controls sharing through that account. The app checks file integrity automatically. Administrators may view specific Google user data only with the user’s explicit, documented permission, when necessary to investigate a security incident or to comply with applicable law.</p>
+    <p>We do not sell Google user data, use it for advertising, build advertising profiles, train AI models with it or send it to data brokers. We do not share it with other parties except as necessary to perform the requested backup or recovery, address security incidents or meet legal obligations.</p>
+    <p>Our use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, and the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API policy</a>.</p>
+    <h2>How long we keep information</h2>
+    <p>The daily backup policy keeps the latest three verified generations. Once the operator approves automated retention, the tool can move older generations to Drive trash only after it verifies the replacement and the retained copies. Until then, or if verification fails, older files may remain. Google Drive’s trash rules apply.</p>
+    <p>Encrypted installation packages and recovery documentation stay outside daily rotation until the owner explicitly retires them. Authorized administrators retain local recovery copies and verification records only as needed for recovery, integrity checks and applicable recordkeeping obligations. They remove obsolete credentials when disconnecting the integration.</p>
+    <h2>Revoke access or request deletion</h2>
+    <p>You can remove this app from your <a href="https://myaccount.google.com/connections">Google Account connections</a> at any time. Revocation prevents new authorized transfers. It leaves existing backups and local copies in place.</p>
+    <p>To request access, correction or deletion, contact the Dieja or Teakline ERP administrator through your internal support channel or the support email shown on the Google consent screen. Identify the relevant archive or date. Never send a password, token, private key or backup file with your request. The administrator will verify your authority and explain any legal or recovery obligations that limit deletion.</p>
+    <h2>This website and policy changes</h2>
+    <p>This public website contains no sign-in, forms, advertising or analytics scripts. GitHub Pages hosts these pages and logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. No ERP archive or Google access token is sent to this site.</p>
+    <p>We will update the date on this page and notify affected operators before material changes to our use of Google data. We will request fresh consent when required.</p>
+  </article>
+</main>
+<footer class="frame">
+  <span>ERP Backup Dieja Teakline</span>
+  <a href="./">Back to overview</a>
+</footer>
+</body>
+</html>

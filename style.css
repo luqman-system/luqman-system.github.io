@@ -1,0 +1,82 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#122f2d;--teal:#134f46;--muted:#425d59;--line:#cbdad4;--green:#12634f;--paper:#fcfdf9}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.0625rem/1.64 "Segoe UI",system-ui,sans-serif}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:2px;color:#06392b}
+a:focus-visible{outline:3px solid #b55a12;outline-offset:5px;border-radius:3px}
+.skip{position:fixed;top:-10em;left:1em;background:white;padding:.5em;z-index:1}
+.skip:focus{top:1em}
+.frame{width:min(1120px,89%);margin-inline:auto}
+header,footer,nav,.brand,.action{display:flex;align-items:center}
+header,footer{justify-content:space-between;flex-wrap:wrap;gap:1rem}
+header{padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.brand{font-size:1.19rem;font-weight:720;letter-spacing:-.035em;gap:.65rem;color:var(--teal)}
+.brand,nav a,.action{text-decoration:none}
+nav{gap:clamp(1rem,4vw,2.4rem);font-size:.94rem;font-weight:600}
+nav a{color:var(--muted);padding:.35rem 0;border-bottom:2px solid transparent}
+nav a[aria-current],nav a:hover{color:var(--green);border-bottom-color:currentColor}
+.intro,.access,.steps{display:grid;gap:clamp(2rem,5vw,5rem)}
+.intro{grid-template-columns:1.2fr 1fr;align-items:center;padding:clamp(3rem,6.5vw,5.6rem) 0}
+h1,h2,h3,p,ol,ul{margin:0}
+h1,h2,h3{line-height:1.1;text-wrap:balance}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(3.1rem,6.1vw,5.1rem);letter-spacing:-.057em}
+h1 span{display:block;color:var(--green)}
+h2{font-size:clamp(1.94rem,3.5vw,2.58rem);letter-spacing:-.035em}
+h3{font-size:1.24rem;line-height:1.3;letter-spacing:-.023em;margin:.85rem 0 .55rem}
+p,li{color:var(--muted)}
+.label{font-size:.77rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.05rem;color:var(--green)}
+.lead{font-size:clamp(1.12rem,1.65vw,1.25rem);line-height:1.6;margin:1.35rem 0 1.8rem;max-width:50ch}
+.action{width:fit-content;gap:1.25rem;background:var(--teal);color:white;padding:.76rem 1.25rem;border-radius:.6rem;font-weight:600;font-size:1rem}
+.action:hover{background:#092f28;color:white}
+.action span{font-size:1.38rem;line-height:1}
+.art{padding:6%;background:#e5f4e9;border-radius:1.6rem}
+.art svg{display:block;width:100%}
+.process,.access,footer{border-top:1px solid var(--line)}
+.process,.access{padding:clamp(2rem,5vw,4.2rem) 0}
+.steps{list-style:none;padding:0;grid-template-columns:repeat(3,1fr);margin-top:2.2rem;counter-reset:step;gap:clamp(1.5rem,4vw,3.6rem)}
+.steps li{counter-increment:step;font-size:1rem}
+.steps h3{color:var(--ink)}
+.steps li:before{content:"0" counter(step);font:600 .91rem/1.5 ui-monospace,monospace;letter-spacing:.08em;color:var(--green)}
+.access{grid-template-columns:1fr 1.7fr}
+p+p,.policy ul{margin-top:1rem}
+code{background:#e2f0e7;padding:.08em .3em;font-size:.92em;border-radius:.22em;color:#155143}
+.policy{max-width:740px;margin:clamp(2.5rem,5.5vw,5rem) auto}
+.policy h1{font-size:clamp(2.8rem,6.3vw,4.7rem)}
+.policy h2{font-size:clamp(1.7rem,3vw,2.08rem);margin:2.3rem 0 .9rem}
+.policy ul{padding-left:1.25rem}
+.policy li{margin:.7rem 0;padding-left:.3rem}
+.policy li::marker,.policy strong{color:var(--teal)}
+.policy .lead{max-width:67ch}
+.date,footer{font-size:.93rem;color:var(--muted)}
+.date{margin-top:.95rem}
+footer{padding:1.6rem 0 2rem}
+@media(max-width:780px){
+  .intro,.access,.steps{grid-template-columns:1fr}
+  .access{gap:1.2rem}
+  .art{max-width:29rem;width:100%;justify-self:center;padding:2rem}
+  .intro .lead{max-width:55ch}
+  .steps{margin-top:1.5rem}
+  .steps li{max-width:63ch}
+  .steps h3{margin-top:.4rem}
+}
+@media(max-width:500px){
+  header{gap:.6rem;padding:1rem 0}
+  .brand{font-size:1.01rem;gap:.35rem}
+  .brand svg{width:29px;height:29px}
+  nav{font-size:.84rem;gap:.8rem}
+  .art{padding:1.3rem}
+  .intro{padding:2.5rem 0}
+  h1{font-size:clamp(2.38rem,11.5vw,3.5rem)}
+  footer{gap:.45rem}
+}
+@media(max-width:370px){nav{width:100%}}
+@media print{
+  body{font-size:11pt;color:black;background:white}
+  .frame{width:100%}
+  nav,.art,.action,.skip,footer{display:none}
+  .intro,.steps,.access{display:block}
+  h1,h2,h3{break-after:avoid}
+  .policy{margin:1.5rem auto}
+  li{break-inside:avoid}
+}

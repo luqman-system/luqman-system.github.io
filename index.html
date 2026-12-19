@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="How the internal ERP Backup Dieja Teakline application encrypts, checks and restores backups using Google Drive.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>ERP Backup Dieja Teakline</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="frame">
+  <a class="brand" href="./" aria-label="ERP Backup Dieja Teakline home">
+    <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+      <rect width="40" height="40" rx="11" fill="currentColor"/>
+      <path d="m9 14 11-6 11 6-11 6z" fill="#baf2d2"/>
+      <path d="m9 20 11 6 11-6M9 26l11 6 11-6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/>
+    </svg>
+    ERP Backup
+  </a>
+  <nav aria-label="Main">
+    <a href="./" aria-current="page">Overview</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
+</header>
+<main class="frame" id="content">
+  <section class="intro" aria-labelledby="name">
+    <div>
+      <p class="label">Internal application</p>
+      <h1 id="name">ERP Backup <span>Dieja Teakline</span></h1>
+      <p class="lead">Authorized operators at Dieja and Teakline use this tool to keep an encrypted copy of their ERP records in Google Drive and recover them after a disruption.</p>
+      <a class="action" href="privacy.html">Read the Privacy Policy <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 416 348" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <defs>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.1" fill="#a0caba"/>
+          </pattern>
+          <g id="file" stroke="#134f46" stroke-width="2.6" stroke-linejoin="round">
+            <path d="m76 0 132-61 132 61v25l-132 61L76 25Z" fill="#559781"/>
+            <path d="M76 0v25l132 61V61Z" fill="#f9fff9"/>
+            <path d="m76 0 132-61 132 61-132 61Z" fill="#bce9d3"/>
+            <path d="m101 24 45 21" stroke-linecap="round"/>
+            <circle cx="180" cy="60.5" r="3" fill="#134f46"/>
+          </g>
+        </defs>
+        <rect x="1" y="1" width="414" height="346" rx="24" fill="url(#dots)"/>
+        <use href="#file" y="218"/>
+        <use href="#file" y="173"/>
+        <use href="#file" y="128"/>
+        <path d="m208 39 54 20v45c0 35-26 57-54 69-28-12-54-34-54-69V59Z" stroke="#134f46" stroke-width="3.2" fill="#134f46"/>
+        <path d="M192 93V81a16 16 0 1 1 32 0v12" stroke="#fff" stroke-width="6"/>
+        <rect x="181" y="91" width="54" height="41" rx="8" fill="#def7cd"/>
+        <path d="M208 108v10" stroke="#134f46" stroke-width="6" stroke-linecap="round"/>
+        <path d="M81 62v28M67 76h28m240 154v40m-20-20h40" stroke="#226656" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+  <section class="process" aria-labelledby="work">
+    <h2 id="work">How recovery works</h2>
+    <ol class="steps">
+      <li><h3>Encrypt locally</h3><p>The tool packages records, attachments and recovery material. It encrypts the archive with the owner’s public certificate before uploading it.</p></li>
+      <li><h3>Verify the copy</h3><p>The tool reads the encrypted file back from Drive and compares its size and checksum with the original. A failed check keeps earlier backups in place.</p></li>
+      <li><h3>Restore privately</h3><p>An authorized operator retrieves a verified copy. The owner uses a separately stored private key to decrypt it in a controlled recovery environment.</p></li>
+    </ol>
+  </section>
+  <section class="access" aria-labelledby="drive">
+    <h2 id="drive">Why we request Google Drive access</h2>
+    <div>
+      <p>Backups need to remain available if the local server fails. The operator grants the <code>drive.file</code> permission to create, read, update and manage files the app creates or that the operator explicitly makes available to it. The tool also checks available storage. It does not request full Drive access.</p>
+      <p>Offline access allows scheduled transfers without an operator signing in each day. The retention policy keeps the three latest verified daily backups and excludes installation packages and recovery guides.</p>
+      <p>This public site explains the tool. Only authorized operators can run it in the private ERP environment. For help, contact the ERP administrator through your usual internal support channel.</p>
+    </div>
+  </section>
+</main>
+<footer class="frame">
+  <span>ERP Backup Dieja Teakline</span>
+  <a href="privacy.html">Privacy Policy</a>
+</footer>
+</body>
+</html>
